@@ -158,36 +158,40 @@ It consolidates important business KPIs and insights from different areas into a
 
 ### 🏠 Home
 
-![Home Dashboard](Screenshots/Home.png)
+<img width="1597" height="906" alt="Home png" src="https://github.com/user-attachments/assets/eb6917bf-54c0-41dd-8a4c-9bffed052652" />
 
 ---
 
 ### 💰 Finance View
 
-![Finance Dashboard](Screenshots/Finance.png)
+<img width="1597" height="905" alt="Finance png" src="https://github.com/user-attachments/assets/85eae5c0-5153-4b6d-afff-34e68123e49a" />
+
 
 ---
 
 ### 🛒 Sales View
 
-![Sales Dashboard](Screenshots/Sales.png)
+<img width="1611" height="904" alt="sales png" src="https://github.com/user-attachments/assets/9200623a-b06e-444c-bc82-a5787c520d69" />
 
 ---
 
 ### 📢 Marketing View
 
-![Marketing Dashboard](Screenshots/Marketing.png)
+<img width="1600" height="902" alt="Marketing png" src="https://github.com/user-attachments/assets/a81a77fe-743b-4375-a270-0e29cf85dc4f" />
 
 ---
 
 ### 🚚 Supply Chain View
 
-![Supply Chain Dashboard](Screenshots/Supply_Chain.png)
+
+<img width="1600" height="902" alt="Supply-chain png" src="https://github.com/user-attachments/assets/f3a2218e-babf-4cba-8e5e-56b2f3f3186c" />
+
 
 ---
 ### 👔 Executive View
 
-![Executive Dashboard](Screenshots/Executive.png)
+<img width="1613" height="900" alt="Excutive png" src="https://github.com/user-attachments/assets/ca527cbd-8fb7-492a-b56b-a1b8d715444b" />
+
 
 ---
 
