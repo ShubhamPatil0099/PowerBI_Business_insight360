@@ -53,10 +53,10 @@ The goal is to move from **raw data → meaningful insights → better business 
 | **SQL** | Data source / data extraction and analytical workflow |
 
 ---
+## Here is the interactive dashboard link
+https://lnkd.in/d2gD8mhB
 
 ## 📑 Dashboard Pages
-
-https://lnkd.in/d2gD8mhB
 
 ### 🏠 Home
 
