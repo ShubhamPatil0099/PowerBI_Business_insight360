@@ -56,6 +56,8 @@ The goal is to move from **raw data → meaningful insights → better business 
 
 ## 📑 Dashboard Pages
 
+https://lnkd.in/d2gD8mhB
+
 ### 🏠 Home
 
 A centralized landing page designed for easy navigation across all business functions.
